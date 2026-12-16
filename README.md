@@ -27,6 +27,8 @@ For the golden questions file, you copy one question and one SQL answer at a tim
 | `week4` | `1_window_functions_ranking.sql` to `4_verifying_ai_sql.sql`, and `5_olist_raw_examples_lab.sql` | The queries from each Week 4 video, and the lab's demo instructions and example SQL |
 | `week5` | `dim_date.sql` | Week 5 (video 3) and Homework 5: creates the `workspace.week5` schema and the date dimension |
 | `week5` | `1_why_dimensional_modeling.sql` to `6_modeling_for_llms.sql` | The queries from the Week 5 videos (video 5 has none) |
+| `week6` | `2_loading_files.sql`, `4_sources_staging_marts.sql`, `6_lakeflow_pipeline_demo.sql`, `7_orchestration_and_cost.sql` | The queries from the Week 6 videos; the load itself is `week1/02_load_bronze.sql` |
+| `week6/dbt_demo` | `daily_orders.sql`, `_marts.yml`, `_sources_reviews_test.yml` | The demo dbt model and YAML from videos 4 and 5. Not part of Homework 6 |
 
 ## Slides
 
@@ -39,6 +41,7 @@ Each folder holds the files you use while watching that week's videos. Each vide
 | `week3` | `V3.1_aggregates_and_group_by_slides.md` to `V3.5_ctes_and_subqueries_slides.md` |
 | `week4` | `V4.1_window_functions_ranking_slides.md` to `V4.5_olist_raw_examples_checkpoint_2_slides.md` |
 | `week5` | `V5.1_why_dimensional_modeling_slides.md` to `V5.6_modeling_for_llms_slides.md` |
+| `week6` | `V6.1_etl_elt_medallion_slides.md` to `V6.7_orchestration_and_cost_slides.md` |
 
 Diagrams are written in Mermaid. GitHub draws them; the Marp view shows them as code.
 

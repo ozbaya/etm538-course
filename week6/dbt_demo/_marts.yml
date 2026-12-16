@@ -1,0 +1,22 @@
+# Demo YAML for the Week 6 videos (V6.4 descriptions, V6.5 tests). Not part of Homework 6.
+# Goes in models/marts/ of your dbt project.
+version: 2
+
+models:
+  - name: daily_orders
+    description: >
+      Demo mart: one row per purchase day with the number of orders placed that day.
+      Built from stg_orders. Not part of Homework 6.
+    columns:
+      - name: purchase_date_key
+        description: Purchase date as YYYYMMDD. Joins to dim_date.date_key.
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_date')
+                field: date_key
+      - name: orders
+        description: Orders placed that day, every status.
+      - name: canceled_orders
+        description: Orders placed that day whose status is canceled.

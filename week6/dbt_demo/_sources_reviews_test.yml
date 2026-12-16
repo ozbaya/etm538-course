@@ -1,0 +1,11 @@
+# Demo for V6.5: a test on a source that fails. Add this table to the tables list in
+# models/staging/_sources.yml (under the olist_bronze source), then run:
+#   dbt test --select source:olist_bronze.order_reviews
+# Result: the unique test fails with 517 results after Drop 1 (459 on the initial load),
+# because some orders have more than one review. Remove it, or set it to warn, afterward.
+
+      - name: order_reviews
+        columns:
+          - name: order_id
+            data_tests:
+              - unique
