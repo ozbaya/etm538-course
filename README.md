@@ -8,9 +8,10 @@ This repository holds the SQL files you copy into Databricks during the course. 
 
 1. Sign in to GitHub. (github.dev only works when you're signed in.)
 2. On this page, click in the address bar and change `github.com` to `github.dev`, so the address reads `github.dev/ozbaya/etm538-course`. Press Enter. Pressing the `.` key on this page does the same thing.
-3. Visual Studio Code opens in your browser with these files in the left sidebar. Click a folder to open it, then click a file.
-4. Click inside the file, press Cmd+A (Mac) or Ctrl+A (Windows) to select everything and copy it.
-5. In Databricks, open the SQL editor, create a new query and paste.
+3. Visual Studio Code opens in your browser, and the address changes to `vscode.dev/github/ozbaya/etm538-course`. That's normal. The first time, a box says the GitHub Repositories extension wants to sign in using GitHub: click **Allow**.
+4. The files are in the Explorer on the left. Click a folder to open it, then click a file.
+5. Click inside the file, press Cmd+A (Mac) or Ctrl+A (Windows) to select everything and copy it.
+6. In Databricks, open the SQL editor, create a new query and paste.
 
 If github.dev won't open, open the file here on github.com instead and use the copy button above the file's contents.
 
