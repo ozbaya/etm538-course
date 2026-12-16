@@ -1,7 +1,7 @@
 -- ETM 538, Week 9 video: Lab: classifying the Amazon review sample with ai_classify
 --
--- Homework 9 starter (artifact C11). Upload amazon_reviews_sample.parquet (Canvas, Files >
--- Course data) to a folder named amazon in your landing volume first.
+-- Homework 9 starter (artifact C11). Upload amazon_reviews_sample.parquet (Canvas, under
+-- Modules) to a folder named amazon in your landing volume first.
 -- Every ai_classify row is a model call: start with the 50-review sample, then run the
 -- batches. The label list and definitions are the course's fixed list: don't change them,
 -- so the class's results can be compared.

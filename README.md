@@ -55,7 +55,7 @@ Most diagrams are written as text so they show in Marp. A few that show how tabl
 
 ## Where the data is
 
-The data files (Parquet) are on Canvas, in Files > Course data. They're not in this repository.
+The data files (Parquet) are on Canvas, under Modules. They're not in this repository.
 
 ## One rule about the golden questions
 
