@@ -91,13 +91,8 @@ Using Olist
 
 ## Olist's order system: OLTP
 
-```mermaid
-flowchart LR
-    C["customer checks out"] --> O["1 order row"]
-    O --> I["1 to 21 item rows"]
-    O --> P["1 or more payment rows"]
-    O -. "weeks later" .-> R["a review row"]
-```
+- Customer checks out => 1 order row, 1 to 21 item rows and 1 or more payment rows
+- Weeks later => a review row for the order
 
 **Online transaction processing:** many small writes, each touching a few rows, thousands of times a day. Built to record **one order correctly and fast**.
 
@@ -120,16 +115,7 @@ flowchart LR
 
 ## The path data takes
 
-```mermaid
-flowchart LR
-    A["order system"] --> L["load"]
-    B["payments"] --> L
-    C["reviews"] --> L
-    L --> W[("warehouse:<br/>raw, cleaned, modeled")]
-    W --> D["dashboards"]
-    W --> AN["analysts"]
-    W --> AI["AI tools"]
-```
+- Order system, payments and reviews => load => warehouse: raw, cleaned, modeled => dashboards, analysts and AI tools
 
 This term you build the middle: **load, clean, model, define, govern**.
 
