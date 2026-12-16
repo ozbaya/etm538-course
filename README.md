@@ -24,6 +24,7 @@ For the golden questions file, you copy one question and one SQL answer at a tim
 | `week1` | `ETM_538_Golden_Questions.sql` | Homework 1: the 20 benchmark questions and their SQL answers |
 | `week2` | `1_olist_schema_follow_one_order.sql` to `5_sql_editor_lab.sql` | The queries from each Week 2 video, so you can run along |
 | `week3` | `1_aggregates_and_group_by.sql` to `5_ctes_and_subqueries.sql` | The queries from each Week 3 video |
+| `week4` | `1_window_functions_ranking.sql` to `4_verifying_ai_sql.sql`, and `5_olist_raw_examples_lab.sql` | The queries from each Week 4 video, and the lab's demo instructions and example SQL |
 
 ## Slides
 
@@ -34,6 +35,7 @@ Each folder holds the files you use while watching that week's videos. Each vide
 | `week1` | Setup, before Session 1: `V0.1_welcome_slides.md`, `V0.2_databricks_account_and_course_files_slides.md`, `V0.3_loading_the_course_data_slides.md`. After Session 1: `V1.2_olist_raw_genie_and_checkpoint_1_slides.md` |
 | `week2` | `V2.1_olist_schema_slides.md` to `V2.5_sql_editor_lab_slides.md` |
 | `week3` | `V3.1_aggregates_and_group_by_slides.md` to `V3.5_ctes_and_subqueries_slides.md` |
+| `week4` | `V4.1_window_functions_ranking_slides.md` to `V4.5_olist_raw_examples_checkpoint_2_slides.md` |
 
 Diagrams are written in Mermaid. GitHub draws them; the Marp view shows them as code.
 
