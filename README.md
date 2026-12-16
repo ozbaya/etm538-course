@@ -51,7 +51,7 @@ Each folder holds the files you use while watching that week's videos. Each vide
 | `week9` | `V9.1_ai_functions_slides.md` to `V9.6_reverse_etl_slides.md` |
 | `week10` | `V10.1_class_results_slides.md` (cells filled in from the class's results before recording) |
 
-Diagrams are written in Mermaid. GitHub draws them; the Marp view shows them as code.
+Most diagrams are written as text so they show in Marp. A few that show how tables relate (the Olist schema, joins, star schemas and the Week 8 error categories) are still Mermaid: GitHub draws them, and the Marp view shows them as code.
 
 ## Where the data is
 
