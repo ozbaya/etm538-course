@@ -18,20 +18,19 @@ For the golden questions file, you copy one question and one SQL answer at a tim
 
 | Folder | File | When you use it |
 |---|---|---|
-| `setup` | `01_create_landing.sql` | Before Session 1: creates the `olist_bronze` schema and the `landing` volume |
-| `setup` | `02_load_bronze.sql` | Before Session 1, and again in Weeks 6 and 7: loads the data files into the bronze tables |
-| `setup` | `03_check_load.sql` | Before Session 1: checks the row counts after the load |
+| `week1` | `01_create_landing.sql` | Before Session 1: creates the `olist_bronze` schema and the `landing` volume |
+| `week1` | `02_load_bronze.sql` | Before Session 1, and again in Weeks 6 and 7: loads the data files into the bronze tables |
+| `week1` | `03_check_load.sql` | Before Session 1: checks the row counts after the load |
 | `week1` | `ETM_538_Golden_Questions.sql` | Homework 1: the 20 benchmark questions and their SQL answers |
 | `week2` | `1_olist_schema_follow_one_order.sql` to `5_sql_editor_lab.sql` | The queries from each Week 2 video, so you can run along |
 
 ## Slides
 
-Each video's slides are a Markdown file next to that week's SQL files. On GitHub they read as one page, with a line between slides. They're written for [Marp](https://marp.app), so they can also be shown as a slide deck (for example with the Marp extension for VS Code) or exported to PDF.
+Each folder holds the files you use while watching that week's videos. Each video's slides are a Markdown file next to that week's SQL files. On GitHub they read as one page, with a line between slides. They're written for [Marp](https://marp.app), so they can also be shown as a slide deck (for example with the Marp extension for VS Code) or exported to PDF.
 
 | Folder | Slides |
 |---|---|
-| `setup` (before Session 1) | `V0.1_welcome_slides.md`, `V0.2_databricks_account_and_course_files_slides.md`, `V0.3_loading_the_course_data_slides.md` |
-| `week1` | `V1.2_olist_raw_genie_and_checkpoint_1_slides.md` |
+| `week1` | Setup, before Session 1: `V0.1_welcome_slides.md`, `V0.2_databricks_account_and_course_files_slides.md`, `V0.3_loading_the_course_data_slides.md`. After Session 1: `V1.2_olist_raw_genie_and_checkpoint_1_slides.md` |
 | `week2` | `V2.1_olist_schema_slides.md` to `V2.5_sql_editor_lab_slides.md` |
 
 Diagrams are written in Mermaid. GitHub draws them; the Marp view shows them as code.
