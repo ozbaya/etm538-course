@@ -49,7 +49,7 @@ JOIN products p ON i.product_id = p.product_id
 JOIN product_category_name_translation t
   ON p.product_category_name = t.product_category_name
 WHERE i.order_id = '723e462ce1ee50e024887c0b403130f3';
--- Result: Two rows: bebes and baby; cool_stuff and cool_stuff.
+-- Result: Two rows: bebes and baby, then cool_stuff and cool_stuff.
 
 
 -- ---------------------------------------------------------------------
