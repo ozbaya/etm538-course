@@ -40,7 +40,7 @@ Each folder holds the files you use while watching that week's videos. Each vide
 
 | Folder | Slides |
 |---|---|
-| `week1` | Setup, before Session 1: `V0.1_welcome_slides.md`, `V0.2_databricks_account_and_course_files_slides.md`, `V0.3_loading_the_course_data_slides.md`. After Session 1: `V1.2_olist_raw_genie_and_checkpoint_1_slides.md` |
+| `week1` | Setup, before Session 1: `V0.1_welcome_slides.md`, `V0.2_databricks_account_and_course_files_slides.md`, `V0.3_loading_the_course_data_slides.md`. In Session 1: `S1_concepts_and_genie_demo_slides.md`, the slides shown in class. After Session 1: `V1.2_olist_raw_genie_and_checkpoint_1_slides.md` |
 | `week2` | `V2.1_olist_schema_slides.md` to `V2.5_sql_editor_lab_slides.md` |
 | `week3` | `V3.1_aggregates_and_group_by_slides.md` to `V3.5_ctes_and_subqueries_slides.md` |
 | `week4` | `V4.1_window_functions_ranking_slides.md` to `V4.5_olist_raw_examples_checkpoint_2_slides.md` |
