@@ -30,7 +30,7 @@ Each video's slides are a Markdown file next to that week's SQL files. On GitHub
 
 | Folder | Slides |
 |---|---|
-| `week0` (before Session 1) | `V0.1_welcome_slides.md`, `V0.2_databricks_account_and_course_files_slides.md` |
+| `setup` (before Session 1) | `V0.1_welcome_slides.md`, `V0.2_databricks_account_and_course_files_slides.md` |
 | `week1` | `V1.1_loading_the_course_data_slides.md`, `V1.2_olist_raw_genie_and_checkpoint_1_slides.md` |
 | `week2` | `V2.1_olist_schema_slides.md` to `V2.5_sql_editor_lab_slides.md` |
 
