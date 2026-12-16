@@ -4,16 +4,15 @@ ETM 538, Portland State University, Winter 2027.
 
 This repository holds the SQL files you copy into Databricks during the course. You only read and copy them. You never need to change anything here.
 
-## Open the files in VS Code in your browser
+## How to copy a file into Databricks
 
-1. Sign in to GitHub. (github.dev only works when you're signed in.)
-2. On this page, click in the address bar and change `github.com` to `github.dev`, so the address reads `github.dev/ozbaya/etm538-course`. Press Enter. Pressing the `.` key on this page does the same thing.
-3. Visual Studio Code opens in your browser, and the address changes to `vscode.dev/github/ozbaya/etm538-course`. That's normal. The first time, a box says the GitHub Repositories extension wants to sign in using GitHub: click **Allow**.
-4. The files are in the Explorer on the left. Click a folder to open it, then click a file.
-5. Click inside the file, press Cmd+A (Mac) or Ctrl+A (Windows) to select everything and copy it.
-6. In Databricks, open the SQL editor, create a new query and paste.
+You don't need a GitHub account to use this repository.
 
-If github.dev won't open, open the file here on github.com instead and use the copy button above the file's contents.
+1. Click a folder, then a file. GitHub shows the SQL with line numbers.
+2. Click **Copy raw file**, the copy button at the top right of the file. That copies the whole file.
+3. In Databricks, open the SQL editor, create a new query and paste.
+
+For the golden questions file, you copy one question and one SQL answer at a time, so select the text you need with your mouse instead.
 
 ## What's here
 
