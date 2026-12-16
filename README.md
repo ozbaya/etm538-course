@@ -29,6 +29,8 @@ For the golden questions file, you copy one question and one SQL answer at a tim
 | `week5` | `1_why_dimensional_modeling.sql` to `6_modeling_for_llms.sql` | The queries from the Week 5 videos (video 5 has none) |
 | `week6` | `2_loading_files.sql`, `4_sources_staging_marts.sql`, `6_lakeflow_pipeline_demo.sql`, `7_orchestration_and_cost.sql` | The queries from the Week 6 videos; the load itself is `week1/02_load_bronze.sql` |
 | `week6/dbt_demo` | `daily_orders.sql`, `_marts.yml`, `_sources_reviews_test.yml` | The demo dbt model and YAML from videos 4 and 5. Not part of Homework 6 |
+| `week7` | `1_metric_ambiguity.sql`, `3_metric_views.sql`, `4_olist_modeled_examples.sql`, `5_bad_batch_time_travel.sql` | The queries from the Week 7 videos, including the `mv_sales` metric view (video 2 has none) |
+| `week7/dbt_demo` | `_marts.yml` | The Week 6 demo model's YAML with a model contract added, from video 5. Not part of any homework |
 
 ## Slides
 
@@ -42,6 +44,7 @@ Each folder holds the files you use while watching that week's videos. Each vide
 | `week4` | `V4.1_window_functions_ranking_slides.md` to `V4.5_olist_raw_examples_checkpoint_2_slides.md` |
 | `week5` | `V5.1_why_dimensional_modeling_slides.md` to `V5.6_modeling_for_llms_slides.md` |
 | `week6` | `V6.1_etl_elt_medallion_slides.md` to `V6.7_orchestration_and_cost_slides.md` |
+| `week7` | `V7.1_metric_ambiguity_slides.md` to `V7.5_bad_batch_and_team_repo_slides.md` |
 
 Diagrams are written in Mermaid. GitHub draws them; the Marp view shows them as code.
 

@@ -1,0 +1,34 @@
+# Demo YAML for the Week 7 video V7.5: the Week 6 demo model daily_orders with a model
+# contract added. Not part of any homework. Replaces week6/dbt_demo/_marts.yml in
+# models/marts/ of your dbt project.
+#
+# With the contract enforced, dbt checks every column's name and data type before it
+# replaces the table, and the build fails if they don't match. On Databricks, COUNT and
+# count_if return bigint and the date_key macro returns int. If dbt reports a type
+# mismatch, use the type it names.
+version: 2
+
+models:
+  - name: daily_orders
+    description: >
+      Demo mart: one row per purchase day with the number of orders placed that day.
+      Built from stg_orders. Not part of Homework 6.
+    config:
+      contract:
+        enforced: true
+    columns:
+      - name: purchase_date_key
+        data_type: int
+        description: Purchase date as YYYYMMDD. Joins to dim_date.date_key.
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_date')
+                field: date_key
+      - name: orders
+        data_type: bigint
+        description: Orders placed that day, every status.
+      - name: canceled_orders
+        data_type: bigint
+        description: Orders placed that day whose status is canceled.
