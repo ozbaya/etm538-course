@@ -31,6 +31,7 @@ For the golden questions file, you copy one question and one SQL answer at a tim
 | `week6/dbt_demo` | `daily_orders.sql`, `_marts.yml`, `_sources_reviews_test.yml` | The demo dbt model and YAML from videos 4 and 5. Not part of Homework 6 |
 | `week7` | `1_metric_ambiguity.sql`, `3_metric_views.sql`, `4_olist_modeled_examples.sql`, `5_bad_batch_time_travel.sql` | The queries from the Week 7 videos, including the `mv_sales` metric view (video 2 has none) |
 | `week7/dbt_demo` | `_marts.yml` | The Week 6 demo model's YAML with a model contract added, from video 5. Not part of any homework |
+| `week8` | `4_error_categories.sql`, `5_access_control.sql`, `6_where_agents_break.sql` | The queries from the Week 8 videos (videos 1 to 3 have none). `5_access_control.sql` needs your own gold schema and leaves a mask and a row filter you should remove when done |
 
 ## Slides
 
@@ -45,6 +46,7 @@ Each folder holds the files you use while watching that week's videos. Each vide
 | `week5` | `V5.1_why_dimensional_modeling_slides.md` to `V5.6_modeling_for_llms_slides.md` |
 | `week6` | `V6.1_etl_elt_medallion_slides.md` to `V6.7_orchestration_and_cost_slides.md` |
 | `week7` | `V7.1_metric_ambiguity_slides.md` to `V7.5_bad_batch_and_team_repo_slides.md` |
+| `week8` | `V8.1_ai_agents_and_mcp_slides.md` to `V8.6_where_agents_break_slides.md` |
 
 Diagrams are written in Mermaid. GitHub draws them; the Marp view shows them as code.
 
