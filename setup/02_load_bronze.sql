@@ -1,4 +1,4 @@
--- First session, step 2 (and every later load): load every file in the landing volume
+-- Setup, step 2 (and every later load): load every file in the landing volume
 -- that hasn't been loaded yet. Files sit in one folder per load:
 --   /Volumes/workspace/olist_bronze/landing/initial/orders.parquet
 --   /Volumes/workspace/olist_bronze/landing/drop1/orders.parquet  ...

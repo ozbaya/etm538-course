@@ -1,4 +1,4 @@
--- First session, step 3: row counts for all nine bronze tables
+-- Setup, step 3: row counts for all nine bronze tables
 SELECT 'orders' AS table_name, COUNT(*) AS row_count FROM workspace.olist_bronze.orders
 UNION ALL SELECT 'order_items', COUNT(*) FROM workspace.olist_bronze.order_items
 UNION ALL SELECT 'order_payments', COUNT(*) FROM workspace.olist_bronze.order_payments
